@@ -1,0 +1,6 @@
+{
+  "name": "GTA Paris : Les Rues de la Lumière",
+  "description": "Jeu d'action et de conduite en monde ouvert 3D dans Paris : volez des voitures, semez la police sur les Champs-Élysées, accomplissez des braquages et explorez les monuments historiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
